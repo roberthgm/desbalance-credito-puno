@@ -1,0 +1,19 @@
+variable,descripcion,pregunta_ENA
+anio,Año de la encuesta,ANIO
+credito,1 = solicitó y obtuvo crédito en los últimos 12 meses (clase minoritaria),"P901, P902"
+edad,Edad del productor (años),P1104_A
+mujer,1 = productora mujer,P1103
+educacion,Nivel educativo (1 = sin nivel … 10 = superior universitaria completa),P1105
+lengua_nativa,"1 = lengua materna quechua, aymara u otra nativa",P1106
+tam_hogar,Número de miembros del hogar,cap. 1100
+sup_cosechada_ha,Superficie cosechada total (ha),P217
+n_cultivos,Número de cultivos cosechados,cap. 200AB
+pct_riego,% de cultivos con riego,P212
+usa_abonos,1 = usa abonos,P301A_13
+usa_fertilizantes,1 = usa fertilizantes,P301A_14
+vende_cultivos,1 = vendió parte de su producción agrícola,P220
+n_especies_pecuarias,"Número de especies de animales (vacunos, ovinos, alpacas, cuyes…)",P401A
+asociado,"1 = pertenece a una asociación, cooperativa o comité",P801
+capacitacion,1 = recibió capacitación (últimos 3 años),P701
+asistencia_tecnica,1 = recibió asistencia técnica (últimos 3 años),P704
+zona,Región natural (sierra o selva),REGION
