@@ -4,6 +4,8 @@ Trabajo del curso **Ciencia de Datos (2026-II)**, FINESI, Universidad Nacional d
 Tema: **Clases desbalanceadas**.
 Autor: Roberth Carlos Gonzales Mauricio.
 
+**Video de la exposición (YouTube):** https://youtu.be/vvnTl6PZEqc
+
 ## Pregunta
 
 En Puno solo **7.7 %** de los productores agropecuarios solicitó y obtuvo un crédito en los últimos 12 meses: hay unos 12 productores sin crédito por cada uno que lo tiene. ¿Cómo se construye y se evalúa un clasificador cuando la clase que interesa es tan poco frecuente?
