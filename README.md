@@ -4,7 +4,7 @@ Trabajo del curso **Ciencia de Datos (2026-II)**, FINESI, Universidad Nacional d
 Tema: **Clases desbalanceadas**.
 Autor: Roberth Carlos Gonzales Mauricio.
 
-**Video de la exposición (YouTube):** https://youtu.be/vvnTl6PZEqc
+**Video de la exposición (YouTube):** https://youtu.be/quHzJORNopI
 
 ## Pregunta
 
