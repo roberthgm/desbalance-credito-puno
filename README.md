@@ -55,7 +55,7 @@ Requisitos: Python 3.11 o superior. Se trabajó en **Positron**.
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/ROBERTHGONZALES/desbalance-credito-puno.git
+   git clone https://github.com/roberthgm/desbalance-credito-puno.git
    cd desbalance-credito-puno
    ```
 2. Crear el entorno e instalar las librerías:
