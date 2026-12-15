@@ -1,0 +1,4 @@
+,umbral,sensibilidad,precisión,F1,FP (visitas sin resultado),FN (productores no visitados),"costo total (c_FP=1, c_FN=4)"
+"Umbral 0,5",0.5,0.028,0.463,0.053,29,856,3453
+Umbral que maximiza F1,0.172,0.288,0.233,0.258,837,627,3345
+"Umbral por costos t* = 0,2",0.2,0.23,0.252,0.241,603,678,3315
