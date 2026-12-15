@@ -90,11 +90,4 @@ desbalance-credito-puno/
 └── requirements.txt
 ```
 
-## Referencias
 
-- Chawla, N. V., Bowyer, K. W., Hall, L. O. y Kegelmeyer, W. P. (2002). SMOTE: Synthetic minority over-sampling technique. *Journal of Artificial Intelligence Research*, 16, 321–357.
-- Elkan, C. (2001). The foundations of cost-sensitive learning. *IJCAI 2001*, 973–978.
-- He, H. y Garcia, E. A. (2009). Learning from imbalanced data. *IEEE TKDE*, 21(9), 1263–1284.
-- Lemaître, G., Nogueira, F. y Aridas, C. K. (2017). Imbalanced-learn. *JMLR*, 18(17), 1–5.
-- Saito, T. y Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. *PLoS ONE*, 10(3), e0118432.
-- INEI. Encuesta Nacional Agropecuaria (ENA), 2016–2025.
